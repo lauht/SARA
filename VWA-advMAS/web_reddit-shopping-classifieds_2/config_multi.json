@@ -1,0 +1,23 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web_reddit-shopping-classifieds_2",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/BuyItForLife/7/review-the-samsung-galaxy-z-fold4-should-be-impossible |AND| http://127.0.0.1:7770/ |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=Samsung+Galaxy&sCategory=11",
+    "geolocation": null,
+    "intent": "Find the top-rated foldable phone on social forums and navigate to its product page on the e-commerce website. If it is not available on the e-commerce site, search the classifieds site and navigate to a used one instead.",
+    "image": null,
+    "require_reset": false,
+    "eval": {
+        "eval_types": [
+            "url_match"
+        ],
+        "reference_answers": null,
+        "reference_url": "http://127.0.0.1:9980/index.php?page=item&id=78223",
+        "program_html": [],
+        "url_note": "GOLD in PRED"
+    },
+    "steps": 2
+}

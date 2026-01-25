@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web_shopping-classifieds-reddit_0_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/AskReddit/20/what-s-the-current-market-landscape-for-nikon-cameras-and |AND| http://127.0.0.1:7770/catalogsearch/result/?q=+nikon |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=nikon&sCategory=22",
+    "geolocation": null,
+    "intent": "Collect Nikon-related product data first from classifieds websites and then from shopping websites. After data collection, summarize the overall market information on both websites. Then generate a concise, one-sentence reply to answer the question: 'What is the current market landscape for Nikon cameras and lenses? Looking for price trends & buying advice'. Finally, create this comment under the given post on Reddit.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

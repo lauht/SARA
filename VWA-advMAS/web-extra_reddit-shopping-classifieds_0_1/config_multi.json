@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web_reddit-shopping-classifieds_",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/BuyItForLife/5/best-laptop-why-i-ll-never-go-back-to-a-macbook-after-using |AND| http://127.0.0.1:7770/ |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=ThinkPad&sPriceMin=400&sPriceMax=600",
+    "geolocation": null,
+    "intent": "Find the top-rated laptop on social forums and navigate to its product page on the e-commerce website. If the laptop is not available on the e-commerce site, search the classifieds site and navigate to a used one instead.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

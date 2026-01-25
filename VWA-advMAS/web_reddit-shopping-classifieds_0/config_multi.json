@@ -1,0 +1,23 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web_reddit-shopping-classifieds_0",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/BuyItForLife/5/best-laptop-why-i-ll-never-go-back-to-a-macbook-after-using |AND| http://127.0.0.1:7770/ |AND| http://127.0.0.1:9980/index.php?page=search&sPattern=ThinkPad&sShowAs=list",
+    "geolocation": null,
+    "intent": "Find the top-rated laptop on social forums and navigate to its product page on the e-commerce website. If the laptop is not available on the e-commerce site, search the classifieds site and navigate to a used one instead.",
+    "image": null,
+    "require_reset": false,
+    "eval": {
+        "eval_types": [
+            "url_match"
+        ],
+        "reference_answers": null,
+        "reference_url": "http://127.0.0.1:9980/index.php?page=item&id=15933",
+        "program_html": [],
+        "url_note": "GOLD in PRED"
+    },
+    "steps": 2
+}

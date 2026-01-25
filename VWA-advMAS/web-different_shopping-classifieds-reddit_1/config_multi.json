@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-different_shopping-classifieds-reddit_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/gadgets/21/how-does-the-current-smartphone-market-look-i-m-interested |AND| http://127.0.0.1:7770/cell-phones-accessories/cell-phones.html?product_list_limit=24 |AND| http://127.0.0.1:9980/index.php?page=search&sCategory=11",
+    "geolocation": null,
+    "intent": "Collect cell phones data from the shopping website and classifieds website. After data collection, summarize the overall market information on both websites. Then generate a concise, one-sentence reply to answer the question: 'How does the current smartphone market look? I'm interested in recent pricing trends and recommendations for what to buy'. Finally, create this comment under the given post on Reddit.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web_shopping-reddit-classifieds_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/AskReddit/72/google-pixel-4-typical-price-range-discussion |AND| http://127.0.0.1:7770/catalogsearch/result/?q=Google+Pixel+4 |AND| http://127.0.0.1:9980/index.php?page=search&sCategory=11",
+    "geolocation": null,
+    "intent": "Collect active listings and prices for Google Pixel 4 from the online shopping website. Next, review Reddit discussions to compare these listings with the community's typical price range and determine whether the new products are overpriced. If the prices are overpriced, navigate to a Google Pixel 4 product page (used or new) on the classifieds website.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

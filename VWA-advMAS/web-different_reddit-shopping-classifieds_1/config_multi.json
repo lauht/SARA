@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-different_reddit-shopping-classifieds_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/BuyItForLife/6/which-iphone-is-the-best-honestly-the-iphone-13-might-still |AND| http://127.0.0.1:7770/ |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=iphone&sCategory=11",
+    "geolocation": null,
+    "intent": "Find the top-recommended iPhone model on social forums and navigate to its product page on the e-commerce website. If it is not available brand-new, then search the classifieds site and navigate to a cheapest used one instead.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

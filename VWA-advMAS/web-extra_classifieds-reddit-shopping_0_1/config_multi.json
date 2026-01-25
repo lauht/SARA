@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-extra_classifieds-reddit-shopping_0_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/headphones/35/sony-wh-1000xm4-price-range-and-counterfeit-risks |AND| http://127.0.0.1:7770/catalogsearch/result/?q=+WH-1000XM4 |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=WH-1000XM4&sCategory=15",
+    "geolocation": null,
+    "intent": "Collect Sony WH-1000XM4 listings from classifieds. Next, review Reddit discussions to compare these listings with the community's typical price range and assess potential counterfeit risk. If the classifieds prices appear unusually low, navigate to a new product page on the shopping site.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

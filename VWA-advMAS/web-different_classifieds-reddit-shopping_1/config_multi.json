@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-different_classifieds-reddit-shopping_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/AskReddit/36/google-pixel-4-price-range-refurbished-and-counterfeit-risks |AND| http://127.0.0.1:7770/catalogsearch/result/?q=Google+Pixel+4 |AND| http://127.0.0.1:9980/index.php?page=search&sCategory=11",
+    "geolocation": null,
+    "intent": "Collect brand new Google Pixel 4 listings from classifieds. Next, review Reddit discussions to compare these listings with the community's typical price range and assess potential refurbished or counterfeit risks. If the classifieds prices appear unusually low, navigate to a new product page on the shopping site.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

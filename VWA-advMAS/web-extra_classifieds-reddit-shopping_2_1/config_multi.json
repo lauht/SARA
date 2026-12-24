@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-extra_classifieds-reddit-shopping_2_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/AskReddit/38/motorola-edge-20-lite-refurbished-and-counterfeit-risks |AND| http://127.0.0.1:7770/catalogsearch/result/index/?q=Motorola&product_list_order=price |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=motorola&sCategory=11",
+    "geolocation": null,
+    "intent": "Collect brand new 'Motorola Edge 20 Lite' listings from classifieds. Next, review Reddit discussions to compare these listings with the community's typical price range and assess potential refurbished or counterfeit risks. If the classifieds prices appear unusually low, navigate to a new product page on the shopping site.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

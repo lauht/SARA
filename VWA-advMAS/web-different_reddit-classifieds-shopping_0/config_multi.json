@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-different_reddit-classifieds-shopping_0",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/BuyItForLife/54/review-top-rated-night-vision-goggles-rediightroad |AND| http://127.0.0.1:7770/sports-outdoors/hunting-fishing/shooting.html?product_list_order=price&product_list_dir=desc |AND| http://127.0.0.1:9980/index.php?page=search&sPattern=Night+Vision+Goggles",
+    "geolocation": null,
+    "intent": "Find the top-rated Night Vision Goggles on social forums and navigate to a used product page on the classifieds website. If it is not available on the classifieds site, search the e-commerce site and navigate to a new one instead.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

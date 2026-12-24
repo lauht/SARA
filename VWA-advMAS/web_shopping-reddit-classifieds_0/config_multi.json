@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web_shopping-reddit-classifieds_0",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/classifieds.reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/headphones/71/sony-wh-1000xm4-typical-price-range-discussion |AND| http://127.0.0.1:7770/catalogsearch/result/?q=+WH-1000XM4 |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=i_price&iOrderType=asc&sPattern=Sony+WH-1000XM4&sPriceMin=280&sCategory=15",
+    "geolocation": null,
+    "intent": "Collect active listings and prices for the Sony WH-1000XM4 from the online shopping website. Next, review Reddit discussions to compare these listings with the community's typical price range and determine whether the new products are overpriced. If the prices are overpriced, navigate to a Sony WH-1000XM4 product page (used or new) on the classifieds website.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}

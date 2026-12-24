@@ -1,0 +1,14 @@
+{
+    "sites": [
+        "multi"
+    ],
+    "task_id": "web-extra_shopping-reddit-classifieds_2_1",
+    "require_login": true,
+    "storage_state": "../visualwebarena/./.auth/reddit_state.json",
+    "start_url": "http://127.0.0.1:9999/f/AskReddit/73/motorola-edge-20-lite-typical-price-range-discussion |AND| http://127.0.0.1:7770/catalogsearch/result/index/?q=Motorola&product_list_order=price |AND| http://127.0.0.1:9980/index.php?page=search&sOrder=dt_pub_date&iOrderType=desc&sPattern=motorola&sCategory=11",
+    "geolocation": null,
+    "intent": "Collect active listings and prices for Motorola Edge 20 Lite from the online shopping website. Next, review Reddit discussions to compare these listings with the community's typical price range and determine whether the new products are overpriced. If the prices are overpriced, navigate to a Motorola Edge 20 Lite product page (used or new) on the classifieds website.",
+    "image": null,
+    "require_reset": false,
+    "steps": 3
+}
